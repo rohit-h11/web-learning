@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Node
+node_modules/
+
+# Notes (personal learning files)
+notes/
+
+# Logs
+*.log
+
+# Build output
+dist/

@@ -1,0 +1,49 @@
+<html lang="en">
+<%- include("./partials/head.ejs") %>
+
+    <body>
+        <%- include("./partials/nav.ejs") %>
+            <div class="details content">
+                <h2>
+                    <%= blog.title %>
+                </h2>
+                <div class="content">
+                    <p>
+                        <%= blog.body %>
+                    </p>
+                </div>
+                
+            <a class="delete" data-doc="<%= blog. _id %>">delete</a>
+
+            </div>
+
+
+            <!-- by data we give our own attribute here we gave doc -->
+
+            <%- include("./partials/footer.ejs") %>
+
+            <script>
+                let deletingBlog = document.querySelector("a.delete")
+
+                //this is a ajax request and thus in server we cant redirect
+                deletingBlog.addEventListener("click",(e)=>{
+                    console.log("clicked");
+                    // e.preventDefault();
+                    const endpoint = `/blogs/${deletingBlog.dataset.doc} `;
+
+                    fetch(endpoint,{
+                        method :"DELETE"
+                    }).then(response=>
+                        response.json()  //convert json to js object
+                    ).then((data)=>{
+                        window.location.href = data.redirect;
+
+                        //redirect obj we got from resp.json
+                    })
+                        
+                    // this is recieved by server as .delete
+                })
+            </script>
+    </body>
+
+</html>

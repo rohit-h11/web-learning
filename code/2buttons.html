@@ -1,0 +1,52 @@
+<style>
+    .sub
+    {
+        background-color: red;
+        color: white;
+        border: none;
+        height: 30px;
+        width: 100px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-right: 2px; 
+        transition: opacity 0.18s;
+        box-shadow: 0 0 0 black;
+        /* right left blur */
+
+        /* margin is space outside ,inside is padding*/
+        /* adding hover and transitn */
+
+
+    }
+     /* adding hover and transitn */
+     /* previous also + these */
+     /* for smooth transitn*/
+    .sub:hover{
+        background-color: green;
+        opacity: 0.7; /*0 transparent 1 solid */
+
+
+
+
+
+    }
+    /* hover is a pseudo class 
+    similar is active when we click */
+
+    .join{
+        background-color: white;
+        border-color: rgb(47, 89, 151);
+        border-style: solid;
+        border-width: 1px;
+        transition: backgroud-colour 0.2s, border-color 0.18s;
+       
+    }
+    /* transitn not in hover becuase it only applies when we hover so dehovering doesnt work */
+    .join:hover{
+         background-color: rgb(47, 89, 151);
+        border-color: white;
+
+    }
+</style>
+<button class="sub">Subscribe</button>
+<button class="join">join</button>

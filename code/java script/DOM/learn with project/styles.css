@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #444;
+}
+
+#wrapper {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background: #efefef;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+header .search {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Books Section */
+.books {
+    padding: 30px;
+}
+
+.books h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Book List */
+.books ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.books li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-left: 5px solid #ddd;
+    background: #fafafa;
+}
+
+.books li span {
+    font-size: 15px;
+}
+
+/* Delete Button */
+.books li button {
+    background: #9c6bcf;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.books li button:hover {
+    background: #7f4db5;
+}
+
+/* Add Book */
+.add-book {
+    margin-top: 30px;
+    display: flex;
+}
+
+.add-book input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #9c6bcf;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.add-book button {
+    padding: 10px 20px;
+    border: none;
+    background: #9c6bcf;
+    color: white;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.add-book button:hover {
+    background: #7f4db5;
+}

@@ -1,0 +1,36 @@
+.webpage{
+    color: black;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+}
+
+.rs{
+    width: 425px;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+
+}
+.video-player{
+    height: 530px;
+    background-color: aqua;
+}
+
+.title{
+    height: 60px;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+}
+
+.channel-info{
+    height: 70px;
+    background-color: rgb(159, 227, 24);
+}
+
+.ls{
+    flex: 3;
+    
+
+}
